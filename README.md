@@ -1,9 +1,7 @@
-<a href="https://gregorymoustakas.com">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg">
-    <img alt="Gregory Moustakas, web designer and founder of Nexstone Digital, Athens, Greece" src="light_mode.svg" width="100%">
-  </picture>
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg">
+  <img alt="Gregory Moustakas, web designer and founder of Nexstone Digital, Athens, Greece" src="light_mode.svg" width="100%">
+</picture>
 
 Gregory Moustakas is a 15-year-old web designer and the founder of Nexstone Digital, a web design studio in Athens, Greece.
 
