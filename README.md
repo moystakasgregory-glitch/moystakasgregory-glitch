@@ -4,16 +4,16 @@ Gregory Moustakas is a 15-year-old web designer and the founder of Nexstone Digi
 
 ### What I'm working on
 
-**[Nexstone Digital](https://nexstonedigital.com)**
+**[Nexstone Digital](https://nexstonedigital.com)**<br>
 My company. Websites for businesses, designed from scratch and in more than one language. I handle the design, the build, the domain and showing up on Google.
 
-**[gregorymoustakas.com](https://gregorymoustakas.com)**
+**[gregorymoustakas.com](https://gregorymoustakas.com)**<br>
 My own site, in plain HTML, CSS and JavaScript, with no build step.
 
-**AI agents**
+**AI agents**<br>
 Agents that take a job, break it into steps and bring back the result.
 
-**One of One**
+**One of One**<br>
 Built with a team of five at my first hackathon, in Athens. A kid draws a toy, the browser turns the drawing into a 3D plush, and the toy talks back. [Read the story](https://www.linkedin.com/posts/gregory-moustakas-1a2372440_hackathon-commitathens-suihub-ugcPost-7542192850948620288-5kAE/).
 
 ### What I use
